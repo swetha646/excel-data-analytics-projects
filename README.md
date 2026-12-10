@@ -10,8 +10,6 @@ This repository includes four projects, covering an internship project, a mini p
 
 ## 1. Softroniics – Data Analysis & Dashboard
 
-**Project Type:** Internship Project
-
 An end-to-end Excel data analytics project focused on analysing different aspects of an educational institution, including student enrollment, marketing performance, financial activities, placements, and employee operations.
 
 ### Dashboards & Previews
