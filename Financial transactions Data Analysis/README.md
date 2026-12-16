@@ -52,7 +52,7 @@ An interactive dashboard designed to provide an overview of financial and transa
 - KPI tracking
 - Financial dashboard development
 
-![Financial Transactions Data Analysis](Dashboards/Financial%20transactions%20Data%20Analysis.png)
+![Financial Transactions Data Analysis](Dashboards/Financial%20transactions.png)
 
 ## 🎯 Skills Demonstrated
 
